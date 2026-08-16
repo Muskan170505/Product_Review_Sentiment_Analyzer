@@ -1,0 +1,21 @@
+review,rating,clean_review,sentiment,sentiment_score
+"Excellent product, I really loved it!",5,excellent product really loved,Positive,0.8475
+Very good quality and fast delivery.,5,good quality fast delivery,Positive,0.4927
+Product is amazing and works perfectly.,5,product amazing works perfectly,Positive,0.8402
+Good product for the price.,4,good product price,Positive,0.4404
+I am happy with this purchase.,4,happy purchase,Positive,0.5719
+Quality is good but packaging could be better.,4,quality good packaging could better,Positive,0.7003
+The product is okay.,3,product okay,Positive,0.2263
+"Average quality, nothing special.",3,average quality nothing special,Negative,-0.3089
+It works but I expected more.,3,works expected,Neutral,0.0
+Not worth the money.,2,worth money,Negative,-0.1695
+Poor quality and disappointing.,2,poor quality disappointing,Negative,-0.743
+Delivery was late and product was damaged.,1,delivery late product damaged,Negative,-0.4404
+"Very bad product, I regret buying it.",1,bad product regret buying,Negative,-0.7645
+"Terrible quality, completely disappointed.",1,terrible quality completely disappointed,Negative,-0.7574
+Excellent quality and highly recommended.,5,excellent quality highly recommended,Positive,0.6997
+Nice product and good performance.,4,nice product good performance,Positive,0.6908
+Average product with average quality.,3,average product average quality,Neutral,0.0
+Bad experience with this product.,2,bad experience product,Negative,-0.5423
+Worst product I have purchased.,1,worst product purchased,Negative,-0.6249
+Really useful and easy to use.,5,really useful easy use,Positive,0.7474
